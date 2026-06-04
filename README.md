@@ -1,16 +1,58 @@
-## Hi there 👋
+# Hi, I'm Anandhu Latheesh 👋
 
-<!--
-**AnandhuLatheesh/AnandhuLatheesh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
 
-Here are some ideas to get you started:
+🎓 Recent Graduate
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+☁️ Aspiring Cloud & DevOps Engineer
+
+🐳 Learning Docker, Jenkins, AWS and CI/CD
+
+🐍 Python Enthusiast
+
+🚀 Interested in Cloud Infrastructure and Automation
+
+---
+## Skills
+
+### Cloud
+- AWS EC2
+- AWS IAM
+- AWS S3
+
+### DevOps
+- Jenkins
+- Docker
+- Git
+- GitHub
+- CI/CD
+
+### Programming
+- Python
+- HTML
+- CSS
+
+### Operating Systems
+- Linux (Ubuntu)
+
+---
+## Projects
+
+### CI/CD Pipeline using Jenkins, Docker & AWS
+- Built an automated deployment pipeline
+- Integrated GitHub with Jenkins
+- Dockerized the application
+- Deployed on AWS EC2
+
+### MLOps Project
+- Built and deployed machine learning workflow
+- Containerized using Docker
+
+---
+## Currently Learning
+
+- Kubernetes
+- Terraform
+- AWS Advanced Services
+
+---
